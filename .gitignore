@@ -1,0 +1,33 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Experiment outputs, checkpoints, and plots
+outputs/
+outputs_local/
+*.pt
+*.pth
+*.ckpt
+
+# IDE & editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Dataset archives or local data folders (if placed inside repo)
+data/
+datasets/
+data_information.csv
+*.zip
+*.tar.gz
