@@ -1,10 +1,19 @@
-# TRIAGE: Hierarchical Risk-Controlled Conformal Pseudo-Labeling and Volume-Aware Dual-Teacher Gating for Semi-Supervised OCT Classification
+# Risk-Controlled Pseudo-Label Admission for Annotation-Efficient Semi-Supervised Retinal Optical Coherence Tomography Classification
 
 [![Python](https://img.shields.io/badge/Python-%3E%3D3.9-blue.svg)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-%3E%3D2.0-ee4c2c.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Official PyTorch implementation of **TRIAGE**, a clinical-risk-controlled semi-supervised learning framework for three-class Age-related Macular Degeneration (AMD) staging in Optical Coherence Tomography (OCT) B-scans (`NORMAL`, `DRUSEN`, `CNV`).
+Official PyTorch implementation (**TRIAGE**) of the manuscript submitted to *Scientific Reports* (under review) for clinical-risk-controlled semi-supervised three-class Age-related Macular Degeneration (AMD) staging in Optical Coherence Tomography (OCT) B-scans (`NORMAL`, `DRUSEN`, `CNV`).
+
+**Authors:** Md Ashraful Hossen Akash<sup>1,2</sup>, Shyla Afroge<sup>1</sup>, Abdullah Al Mamun<sup>1</sup>, Md. Kishor Morol<sup>2,3</sup>, and Tze Hui Liew<sup>4,5,&#42;</sup>
+
+<sup>1</sup> Department of Computer Science & Engineering, Rajshahi University of Engineering & Technology (RUET), Rajshahi, 6204, Bangladesh.  
+<sup>2</sup> Elite Research Lab LLC, New York, NY, 11432, USA.  
+<sup>3</sup> Department of Computer Science, Cornell University, Ithaca, NY, 14853, USA.  
+<sup>4</sup> Faculty of Information Science and Technology, Multimedia University, Melaka, 75450, Malaysia.  
+<sup>5</sup> Centre for Intelligent Cloud Computing (CICC), Faculty of Information Science and Technology, Multimedia University, Melaka, 75450, Malaysia.  
+<sup>&#42;</sup> Corresponding author.
 
 ---
 
@@ -170,16 +179,16 @@ The following artifacts are written to `--output-dir`:
 If you find this code useful in your research, please consider citing our paper:
 
 ```bibtex
-@article{akash2026triage,
-  title   = {TRIAGE: Hierarchical Risk-Controlled Conformal Pseudo-Labeling and Volume-Aware Dual-Teacher Gating for Semi-Supervised OCT Classification},
-  author  = {Akash, Md. Ashraful Hossen and <Co-authors>},
-  journal = {<Journal Name>},
-  year    = {2026},
-  note    = {Code available at: https://github.com/mdahakash/triage1}
+@article{akash2027triage,
+  title   = {Risk-controlled pseudo-label admission for annotation-efficient semi-supervised retinal optical coherence tomography classification},
+  author  = {Akash, Md Ashraful Hossen and Afroge, Shyla and Al Mamun, Abdullah and Morol, Md. Kishor and Liew, Tze Hui},
+  journal = {Scientific Reports},
+  year    = {2027},
+  note    = {Under review. Code available at: https://github.com/mdahakash/triage1}
 }
 ```
 
-*(Please update the author list, journal name, and DOI/publication details upon manuscript acceptance.)*
+*(Manuscript under review at Scientific Reports; DOI and publication metadata will be updated upon acceptance.)*
 
 ---
 
